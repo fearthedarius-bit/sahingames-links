@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ailesepeti.oyun",
+    "sha256_cert_fingerprints": [
+      "08:CF:80:D6:78:BE:6A:75:E1:DA:7C:87:9C:AA:E9:B7:15:DB:50:46:8F:F7:6E:47:6A:7D:DC:C8:AD:D5:5B:78"
+    ]
+  }
+}]
